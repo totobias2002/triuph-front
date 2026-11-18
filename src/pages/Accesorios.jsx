@@ -1,25 +1,22 @@
-import ContactSection from '../components/ContactSection'
+import { dealer, mostrarContacto } from '../data/dealer'
+import { wa } from '../lib'
 
-const CATALOGO = '/docs/catalogo-indumentaria.pdf'
-
-// Igual que Service: una sola foto a pantalla completa, titulo arriba y el texto en una card (con el boton para ingresar)
+// Igual que Service: una sola foto a pantalla completa, titulo arriba y el texto en una card
 export default function Accesorios() {
   return (
     <>
       <section className="svc-bg" style={{ backgroundImage: 'url(/img/hero-accesorios.jpg)' }}>
         <div className="svc-wrap">
-          <h1>Diseñá la Triumph de tus sueños</h1>
-          <p className="svc-sub">con la línea completa de accesorios originales</p>
+          <h1>Repuestos &amp; Accesorios</h1>
           <div className="svc-card">
-            <span className="svc-k">Accesorios originales</span>
-            <h2>Encontrá el accesorio que buscás</h2>
-            <p>Encontrá todos los <b>accesorios originales Triumph</b> en nuestra tienda oficial de Mercado Libre. Equipá tu moto con la calidad y confianza que solo Triumph puede ofrecerte.</p>
-            <p>Ingresá y buscá el accesorio que necesitás para tu moto Triumph.</p>
-            <a className="btn red" href={CATALOGO} target="_blank" rel="noreferrer">Ingresá acá</a>
+            <span className="svc-k">Originales Triumph</span>
+            <h2>Repuestos y Accesorios originales</h2>
+            <p><b>¡Encontrá todo lo que buscás!</b></p>
+            <p>Equipá tu moto con la calidad y confianza que solo Triumph puede ofrecerte.</p>
+            {mostrarContacto && <a className="btn red" href={wa('Hola! Quiero consultar por repuestos y accesorios')} target="_blank" rel="noreferrer">Contactanos al {dealer.telefono}</a>}
           </div>
         </div>
       </section>
-      <ContactSection />
     </>
   )
 }

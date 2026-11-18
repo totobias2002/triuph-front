@@ -1,20 +1,28 @@
 import { useState } from 'react'
 import { models } from '../data/models'
+import { listados } from '../data/listados'
 import { dealer } from '../data/dealer'
-import { wa } from '../lib'
 
-export default function ContactForm({ modelo = '' }) {
+// Lista de modelos para el desplegable: todos los del listado de la agencia (sin repetir)
+const nombresModelos = [...new Set(listados.flatMap((s) => s.grupos.flatMap(([, ms]) => ms.map(([n]) => n))))]
+
+// tipo 'consulta' (Consultas) o 'service' (turno de taller). Los dos se redirigen por mail a dealer.email.
+export default function ContactForm({ modelo = '', tipo = 'consulta' }) {
   const [enviado, setEnviado] = useState(false)
   const onSubmit = async (e) => {
     e.preventDefault()
     const d = Object.fromEntries(new FormData(e.target))
     if (dealer.formEndpoint) {
       try {
-        await fetch(dealer.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) })
+        await fetch(dealer.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ tipo, ...d }) })
         setEnviado(true); return
-      } catch { /* cae a WhatsApp */ }
+      } catch { /* cae al mail */ }
     }
-    window.open(wa(`Hola! Soy ${d.nombre} ${d.apellido}. Producto: ${d.producto || '-'}. Tel: ${d.telefono}. Email: ${d.email}. ${d.localidad || ''} ${d.provincia || ''}. ${d.comentario || ''}`), '_blank')
+    const lineas = tipo === 'service'
+      ? [`Nombre: ${d.nombre} ${d.apellido}`, `Email: ${d.email}`, `Teléfono: ${d.telefono}`, `Modelo: ${d.producto || '-'}`, `Kilómetros: ${d.km || '-'}`, `Tipo de service: ${d.servicio || '-'}`]
+      : [`Nombre: ${d.nombre} ${d.apellido}`, `Email: ${d.email}`, `Teléfono: ${d.telefono}`, `Localidad: ${d.localidad || '-'}`, `Provincia: ${d.provincia || '-'}`, `Modelo de interés: ${d.producto || '-'}`, '', d.comentario || '']
+    const asunto = tipo === 'service' ? `Turno de service - ${d.nombre} ${d.apellido}` : `Consulta web - ${d.nombre} ${d.apellido}`
+    window.location.href = `mailto:${dealer.email}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(lineas.join('\n'))}`
     setEnviado(true)
   }
   if (enviado) return <p className="ok">¡Gracias! Te contactaremos a la brevedad.</p>
@@ -22,16 +30,29 @@ export default function ContactForm({ modelo = '' }) {
     <form className="form" onSubmit={onSubmit}>
       <input name="nombre" placeholder="Nombre" required />
       <input name="apellido" placeholder="Apellido" required />
-      <input name="email" type="email" placeholder="Email" required />
+      <input name="email" type="email" placeholder="E-mail" required />
       <input name="telefono" placeholder="Teléfono" required />
-      <input name="localidad" placeholder="Localidad" />
-      <input name="provincia" placeholder="Provincia" />
-      <select name="producto" defaultValue={modelo}>
-        <option value="">Elegir modelo de interés</option>
-        {models.map((m) => <option key={m.slug}>{m.name}</option>)}
-      </select>
-      <textarea name="comentario" placeholder="Comentario" rows="3" />
-      <button className="btn" type="submit">Enviar mensaje</button>
+      {tipo === 'service' ? (
+        <>
+          <select name="producto" defaultValue={modelo} required>
+            <option value="">Modelo</option>
+            {models.map((m) => <option key={m.slug}>{m.name}</option>)}
+          </select>
+          <input name="km" placeholder="Kilómetros" inputMode="numeric" />
+          <input name="servicio" placeholder="Tipo de service" />
+        </>
+      ) : (
+        <>
+          <input name="localidad" placeholder="Localidad" />
+          <input name="provincia" placeholder="Provincia" />
+          <select name="producto" defaultValue={modelo}>
+            <option value="">Modelo de interés</option>
+            {nombresModelos.map((n) => <option key={n}>{n}</option>)}
+          </select>
+          <textarea name="comentario" placeholder="Consulta" rows="3" />
+        </>
+      )}
+      <button className="btn" type="submit">Enviar</button>
     </form>
   )
 }

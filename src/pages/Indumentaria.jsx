@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react'
-import ContactSection from '../components/ContactSection'
 
 const CATALOGO = '/docs/catalogo-indumentaria.pdf'
 const FOTOS = [1, 2, 3, 4, 5, 6].map((n) => `/img/indumentaria-${n}.jpg`)
@@ -70,7 +69,7 @@ function Book() {
 
 export default function Indumentaria() {
   return (
-    <>
+    <div className="ind-una">
       <section className="book">
         <Book />
       </section>
@@ -89,7 +88,6 @@ export default function Indumentaria() {
       <section className="book-cierre">
   <p className="book-t">Nos hemos ganado la reputación de crear clásicos y nuestra colección de ropa casual no iba a ser menos. Diseñada totalmente por nosotros, la colección incluye prendas modernas fabricadas con maestría y cariño. Encontrarás chaquetas y sudaderas, además de camisetas y polos estampados que aportan ese estilo que te hace destacar entre la multitud.</p>
       </section>
-      <ContactSection />
-    </>
+    </div>
   )
 }

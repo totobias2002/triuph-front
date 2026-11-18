@@ -1,11 +1,14 @@
 import { models } from '../data/models'
 import { categorias } from '../data/categorias'
 import BikeCard from '../components/BikeCard'
-import ContactSection from '../components/ContactSection'
+import { Link } from 'react-router-dom'
+import { listados } from '../data/listados'
+import { modelPath } from '../lib'
 
 export default function Category({ cat }) {
   const c = categorias[cat]
   const lista = c.motos.map((slug) => models.find((m) => m.slug === slug)).filter(Boolean)
+  const grupos = listados.find((l) => l.cat === c.titulo)?.grupos || []
   return (
     <>
       <section className="cat-full" style={{ '--bg': `url(${c.hero})` }}>
@@ -14,7 +17,20 @@ export default function Category({ cat }) {
           {lista.map((m) => <BikeCard key={m.slug} m={m} foto={c.fotos?.[m.slug]} />)}
         </div>
       </section>
-      <ContactSection />
+      <section className="cat-lista">
+        <h2>Todos los modelos {c.titulo}</h2>
+        <div className="cat-lista-g">
+          {grupos.map(([titulo, ms]) => (
+            <div key={titulo} className="cat-lista-c">
+              <h3>{titulo}</h3>
+              {ms.map(([nombre, sl]) => {
+                const m = sl && models.find((x) => x.slug === sl)
+                return m ? <Link key={nombre} to={modelPath(m)}>{nombre}</Link> : <span key={nombre}>{nombre}</span>
+              })}
+            </div>
+          ))}
+        </div>
+      </section>
     </>
   )
 }

@@ -1,42 +1,33 @@
 import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { models } from '../data/models'
+import { listados as secciones } from '../data/listados'
 import { modelPath } from '../lib'
 import { mostrarOfertas } from '../data/dealer'
-
-// Menu "Motos": 3 secciones (las mismas categorias del sitio) y dentro cada familia con sus modelos
-const secciones = [
-  { cat: 'Classics', to: '/classics', grupos: [
-    ['Bonneville', ['bonneville-t100', 'bonneville-t120', 'bonneville-bobber']],
-    ['Scrambler', ['scrambler-1200-x', 'scrambler-400-x', 'scrambler-400-x-copy']],
-  ] },
-  { cat: 'Roadsters', to: '/roadsters', grupos: [
-    ['400 cc', ['tracker-400', 'thruxton-400', 'speed-400']],
-    ['Speed', ['speed-twin-900', 'speed-triple-1200-rr']],
-    ['Street Triple', ['street-triple-765-rs']],
-    ['Trident', ['trident-660']],
-  ] },
-  { cat: 'Adventure', to: '/adventure', grupos: [
-    ['Tiger 900', ['tiger-900', 'tiger-900-gt-pro', 'tiger-900-alpine-edition', 'tiger-900-desert-edition']],
-    ['Tiger 1200', ['tiger-1200-rally-pro', 'tiger-1200-gt-pro', 'tiger-1200-rally-explorer', 'tiger-1200-alpine-edition', 'tiger-1200-desert-edition']],
-    ['Tiger Sport', ['tiger-sport-660', 'tiger-sport-800']],
-  ] },
-]
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   // Donde estoy parado: resalta la seccion (Motos / Postventa) y la moto o categoria actual
   const { pathname } = useLocation()
   const enMotos = secciones.some((s) => pathname === s.to || pathname.startsWith(s.to + '/'))
+  const enNos = pathname === '/nosotros'
+  const enCons = pathname === '/consultas'
   const enPost = ['/service', '/accesorios-triumph', '/indumentaria'].some((r) => pathname.startsWith(r))
   const cur = (to) => (pathname === to ? 'aqui' : undefined)
-  const close = () => setOpen(false)
+  // Al tocar un link del desplegable (modelo de moto, Postventa, "Ver todas") el menu se cierra y no vuelve a abrirse
+  // hasta que el mouse salga del menu y vuelva a entrar (si no, queda abierto porque el mouse sigue encima).
+  const [cerrado, setCerrado] = useState(false)
+  const close = () => {
+    setOpen(false)
+    setCerrado(true)
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur()
+  }
   return (
     <header className="nav">
       <div className="nav-in">
-        <Link to="/" className="logo" onClick={close}><img src="/img/logo.svg" alt="Triumph" /></Link>
+        <Link to="/" className="logo" onClick={close}><img src="/img/logo-triumph-blanco.png" alt="Triumph" /></Link>
         <button className="burger" aria-label="Menú" onClick={() => setOpen(!open)}><span /><span /><span /></button>
-        <nav className={open ? 'menu open' : 'menu'}>
+        <nav className={(open ? 'menu open' : 'menu') + (cerrado ? ' dd-off' : '')} onMouseLeave={() => setCerrado(false)}>
           {mostrarOfertas && <NavLink to="/ofertas" className={({ isActive }) => (isActive ? 'hl active oferta-nav' : 'hl oferta-nav')} onClick={close}>Ofertas</NavLink>}
           <div className="dd dd-wide">
             <span className={enMotos ? 'dd-t aqui' : 'dd-t'}>Motos</span>
@@ -48,9 +39,12 @@ export default function Navbar() {
                     {sec.grupos.map(([titulo, slugs]) => (
                       <div key={titulo} className="dd-col">
                         <span className="dd-h">{titulo}</span>
-                        {slugs.map((sl) => models.find((m) => m.slug === sl)).filter(Boolean).map((m) => (
-                          <Link key={m.slug} to={modelPath(m)} className={cur(modelPath(m))} onClick={close}>{m.name}</Link>
-                        ))}
+                        {slugs.map(([nombre, sl]) => {
+                          const m = sl && models.find((x) => x.slug === sl)
+                          return m
+                            ? <Link key={nombre} to={modelPath(m)} className={cur(modelPath(m))} onClick={close}>{nombre}</Link>
+                            : <span key={nombre} className="dd-sin">{nombre}</span>
+                        })}
                       </div>
                     ))}
                   </div>
@@ -63,11 +57,13 @@ export default function Navbar() {
             <div className="dd-m small">
               <div className="dd-col">
                 <Link to="/service" className={cur('/service')} onClick={close}>Service</Link>
-                <Link to="/accesorios-triumph" className={cur('/accesorios-triumph')} onClick={close}>Accesorios</Link>
+                <Link to="/accesorios-triumph" className={cur('/accesorios-triumph')} onClick={close}>Repuestos y Accesorios</Link>
                 <Link to="/indumentaria" className={cur('/indumentaria')} onClick={close}>Indumentaria</Link>
               </div>
             </div>
           </div>
+          <NavLink to="/nosotros" className={enNos ? 'hl active' : 'hl'} onClick={close}>Nosotros</NavLink>
+          <NavLink to="/consultas" className={enCons ? 'hl active' : 'hl'} onClick={close}>Consultas</NavLink>
           {/* "Contacto" y "Agendá tu Test Ride" SACADOS del menu (pedido 2026-11-13): llevaban al formulario, que esta oculto */}
         </nav>
       </div>

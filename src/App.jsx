@@ -10,6 +10,8 @@ import Ofertas from './pages/Ofertas'
 import Service from './pages/Service'
 import Accesorios from './pages/Accesorios'
 import Indumentaria from './pages/Indumentaria'
+import Nosotros from './pages/Nosotros'
+import Consultas from './pages/Consultas'
 import Privacidad from './pages/Privacidad'
 import { mostrarOfertas } from './data/dealer'
 
@@ -39,6 +41,8 @@ export default function App() {
           <Route path="/accesorios-triumph" element={<Accesorios />} />
           <Route path="/accesorios" element={<Navigate to="/accesorios-triumph" replace />} />
           <Route path="/indumentaria" element={<Indumentaria />} />
+          <Route path="/nosotros" element={<Nosotros />} />
+          <Route path="/consultas" element={<Consultas />} />
           <Route path="/politica-de-cookies" element={<Privacidad />} />
           <Route path="*" element={<Home />} />
         </Routes>

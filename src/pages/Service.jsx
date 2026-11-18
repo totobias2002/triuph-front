@@ -1,15 +1,14 @@
-import { wa } from '../lib'
-import { mostrarContacto } from '../data/dealer'
-import ContactSection from '../components/ContactSection'
+import { dealer, mostrarContacto } from '../data/dealer'
+import ContactForm from '../components/ContactForm'
 
 export default function Service() {
   return (
     <>
-      <section className="svc-bg" id="turno" style={{ backgroundImage: 'url(/img/taller.jpg)' }}>
+      <section className="svc-bg svc-fit" id="turno" style={{ backgroundImage: 'url(/img/taller-madero.jpg)' }}>
         <div className="svc-wrap">
-          <h1>Service y Repuestos</h1>
-          <p className="svc-sub">Para mantener tu moto en perfecto estado</p>
+          <h1>Service</h1>
         <div className="svc-card">
+          <div className="svc-izq">
           <span className="svc-k">Taller oficial</span>
           <h2>Reservá tu turno</h2>
           <p>Cuidar tu moto es cuidar tu camino. En nuestro concesionario contamos con un taller oficial equipado con la última tecnología, repuestos originales y un equipo de técnicos especializados listos para garantizar el mejor rendimiento de tu moto.</p>
@@ -18,12 +17,13 @@ export default function Service() {
             <li>Extendé la vida útil de tu moto</li>
             <li>Seguridad y confianza en cada viaje</li>
           </ul>
-          <p>Agendá tu turno y realizá el service oficial en nuestro concesionario. Dale a tu moto la atención que se merece.</p>
-          {mostrarContacto && <a className="btn red" href={wa('Hola! Quiero reservar un turno de service')} target="_blank" rel="noreferrer">Reservá tu turno</a>}
+          <p>Dale a tu moto la atención que se merece. Agendá tu turno y realizá el service oficial en nuestro concesionario.</p>
+          <p className="svc-datos"><b>Taller:</b> {dealer.tallerDireccion}<br /><b>Teléfono:</b> <a href={`tel:${dealer.tallerTelefono.replace(/[^+\d]/g, '')}`}>{dealer.tallerTelefono}</a><br /><b>Horarios:</b> {dealer.tallerHorarios}</p>
+          </div>
+          <div className="svc-der">{mostrarContacto && <ContactForm tipo="service" />}</div>
         </div>
         </div>
       </section>
-      <ContactSection />
     </>
   )
 }
