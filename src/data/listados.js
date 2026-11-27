@@ -1,11 +1,12 @@
 // Listado completo de modelos por categoria (pedido de la agencia, docx de correcciones 2026-11-17).
-// Cada modelo es [nombre, slug]. Si el slug es null, todavia no tiene ficha: se muestra como texto, sin link.
+// Cada modelo es [nombre, slug]. Si el slug es null, todavia no tiene ficha: se muestra como texto, sin link,
+// salvo que tenga un tercer dato con el PDF de su ficha tecnica: ahi el nombre abre el PDF.
 // Para sumar la ficha de uno: crear la moto en models.js y poner aca su slug.
 export const listados = [
   { cat: 'Classics', to: '/classics', grupos: [
-    ['Bonneville', [['Bobber', 'bonneville-bobber'], ['Speedmaster', null], ['Bonneville T100', 'bonneville-t100'], ['Bonneville T100 + Black Edition', null], ['Bonneville T120', 'bonneville-t120'], ['Bonneville T120 + Black Edition', null]]],
-    ['Scrambler', [['Scrambler 400', 'scrambler-400-x'], ['Scrambler 400 XC', 'scrambler-400-x-copy'], ['Scrambler 900', null], ['Scrambler 1200', 'scrambler-1200-x']]],
-    ['Speed Twin', [['Speed 400', 'speed-400'], ['Speed Twin 1200', null], ['Speed Twin 900', 'speed-twin-900'], ['Speed Twin 1200 Café Racer', null], ['Speed Twin 1200 RS', null]]],
+    ['Bonneville', [['Bobber', 'bonneville-bobber'], ['Speedmaster', null, '/docs/fichas/ficha-boneville-speedmaster.pdf'], ['Bonneville T100', 'bonneville-t100'], ['Bonneville T100 + Black Edition', null], ['Bonneville T120', 'bonneville-t120'], ['Bonneville T120 + Black Edition', null]]],
+    ['Scrambler', [['Scrambler 400', 'scrambler-400-x'], ['Scrambler 400 XC', 'scrambler-400-x-copy'], ['Scrambler 900', null, '/docs/fichas/ficha-scrambler-900.pdf'], ['Scrambler 1200', 'scrambler-1200-x']]],
+    ['Speed Twin', [['Speed 400', 'speed-400'], ['Speed Twin 1200', null, '/docs/fichas/ficha-Speed-Twin-1200.pdf'], ['Speed Twin 900', 'speed-twin-900'], ['Speed Twin 1200 Café Racer', null], ['Speed Twin 1200 RS', null]]],
     ['Otros', [['Street Twin', null], ['Thruxton 400', 'thruxton-400'], ['Thruxton RS', null], ['Tracker 400', 'tracker-400']]],
   ] },
   { cat: 'Roadsters', to: '/roadsters', grupos: [

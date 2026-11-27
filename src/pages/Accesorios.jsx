@@ -13,7 +13,7 @@ export default function Accesorios() {
             <h2>Repuestos y Accesorios originales</h2>
             <p><b>¡Encontrá todo lo que buscás!</b></p>
             <p>Equipá tu moto con la calidad y confianza que solo Triumph puede ofrecerte.</p>
-            {mostrarContacto && <a className="btn red" href={wa('Hola! Quiero consultar por repuestos y accesorios')} target="_blank" rel="noreferrer">Contactanos al {dealer.telefono}</a>}
+            {mostrarContacto && <a className="btn red" href={wa('Hola! Quiero consultar por repuestos y accesorios')} target="_blank" rel="noreferrer">Contactanos al <span className="tel">{dealer.telefono}</span></a>}
           </div>
         </div>
       </section>

@@ -173,6 +173,7 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .insta-post:hover img{transform:scale(1.06)}.insta-post:hover .insta-ov,.insta-post:focus-visible .insta-ov{opacity:1}
 @media(max-width:768px){.insta-grid{grid-template-columns:repeat(2,1fr)}.insta{padding:56px 16px}}
 .contacto{display:flex;align-items:center;justify-content:center;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);padding:72px 20px;color:#fff;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.78)),url(/img/frente-madero.jpg) center/cover no-repeat}
+.contacto.salon{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.68)),url(/img/salon-madero.jpg)}
 .contacto .narrow{width:100%;max-width:820px;padding:clamp(20px,4.5vh,46px) clamp(18px,4vw,52px);background:rgba(8,8,8,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);border-top:3px solid var(--hl);box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .contacto h2{text-align:center;text-transform:uppercase;letter-spacing:.08em}
 .contacto .muted{color:#ddd;text-align:center;margin-top:6px}
@@ -223,6 +224,7 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .cat-full{height:calc(100vh - 72px);height:calc(100svh - 72px);display:flex;flex-direction:column;align-items:center;gap:clamp(8px,2vh,22px);padding:clamp(12px,3vh,34px) 20px clamp(14px,3vh,30px);color:#fff;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.62)),var(--bg) center/cover no-repeat,#111}
 .cat-full h1{color:#fff;font-size:clamp(1.8rem,min(5vw,7vh),3.6rem);text-align:center}
 .cat-cards{flex:1 1 0;min-height:0;width:100%;max-width:1200px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:clamp(10px,2.2vh,26px)}
+.cat-cards .bcard:last-child:nth-child(odd){grid-column:1/-1}
 .cat-cards .bcard{aspect-ratio:auto;min-height:0;box-shadow:0 14px 34px rgba(0,0,0,.4)}
 .cat-cards .bcard h3{font-size:clamp(1.1rem,min(2.6vw,3.8vh),2.1rem)}
 .cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;max-width:1260px;margin:0 auto;padding:56px 20px}
@@ -495,16 +497,12 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .cat-lista-g{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
 .cat-lista-c{display:flex;flex-direction:column;gap:6px}.cat-lista-c h3{text-transform:uppercase;letter-spacing:.08em;font-size:1rem;margin-bottom:6px}
 .cat-lista-c a{color:#ddd}.cat-lista-c a:hover{color:#fff}.cat-lista-c span{color:#888}
-.nos{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 72px);background:#0c0c0c;color:#fff}
-.nos-img{width:100%;height:100%;object-fit:cover;min-height:320px}
-.nos-txt{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(28px,5vw,64px)}
-.nos-txt h1{text-transform:uppercase;letter-spacing:.06em}.nos-txt p{color:#ddd;line-height:1.6}.nos-txt b{color:#fff}
 .foot-in{grid-template-columns:1fr 1fr 1fr 1.6fr}
 .foot-in>.foot-datos{align-items:flex-end;text-align:right}
 .foot-datos a:hover{color:#fff}
 .foot-redes{display:flex;gap:16px;margin-top:10px}.foot-redes a{color:#fff;display:flex}.foot-redes a:hover{color:var(--hl)}
 .wapp{padding:0;width:56px;height:56px;justify-content:center;border-radius:50%}.wapp-t{display:none}
-@media(max-width:768px){.nos{grid-template-columns:1fr}.nos-img{min-height:240px;height:42vh}.foot-in>.foot-datos{align-items:flex-start;text-align:left}}
+@media(max-width:768px){.foot-in>.foot-datos{align-items:flex-start;text-align:left}}
 .svc-card .form{width:100%;align-self:stretch}
 /* Menu Motos en 3 columnas (una por categoria); el panel se ajusta al contenido para que no quede nada afuera */
 @media(min-width:901px){
@@ -529,7 +527,6 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .ind-una .svc-card .btn{padding:clamp(8px,1.4vh,13px) 22px;align-self:flex-start}
 .ind-una .book-cierre{padding:clamp(8px,1.6vh,18px) 20px}
 .ind-una .book-t{font-size:clamp(.7rem,1.5vh,.88rem);line-height:1.45;max-width:980px}
-.nos-logo{height:clamp(56px,9vh,84px);width:auto;align-self:flex-start;margin-bottom:6px}
 /* Service en una sola pantalla sin scroll: texto a la izquierda, formulario a la derecha (pedido 2026-11-18) */
 .svc-fit{height:calc(100vh - 72px);height:calc(100svh - 72px);min-height:0;padding:clamp(8px,2vh,24px) 20px;overflow:hidden}
 .svc-fit .svc-wrap{max-width:1040px;gap:clamp(4px,1vh,10px)}
@@ -544,15 +541,8 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .svc-fit .svc-card .form input,.svc-fit .svc-card .form select{padding:clamp(8px,1.5vh,14px) 12px;font-size:clamp(.75rem,1.6vh,.9rem)}
 .svc-fit .svc-card .form .btn{padding:clamp(9px,1.6vh,15px)}
 @media(max-width:820px){.svc-fit{height:auto;min-height:calc(100svh - 72px);overflow:visible}.svc-fit .svc-card{grid-template-columns:1fr}}
-.nos-logo{margin:10px 0 0}
 /* Nosotros en celular: todo en una pantalla sin scroll (pedido 2026-11-18). Imagen arriba y texto/logo debajo, tamaños segun el alto */
 @media(max-width:768px){
-  .nos{grid-template-columns:1fr;grid-template-rows:minmax(80px,26%) minmax(0,1fr);height:calc(100vh - 72px);height:calc(100svh - 72px);min-height:0;overflow:hidden}
-  .nos-img{min-height:0;height:100%}
-  .nos-txt{padding:clamp(8px,1.8vh,16px) 18px;gap:clamp(4px,.9vh,9px);justify-content:center;min-height:0}
-  .nos-txt h1{font-size:clamp(1.1rem,3vh,1.7rem);line-height:1.1}
-  .nos-txt p{font-size:clamp(.62rem,1.45vh,.82rem);line-height:1.35;margin:0}
-  .nos-logo{height:clamp(30px,5.5vh,52px);margin-top:2px}
 }
 
 /* Service: titulo arriba de la pantalla y la card centrada en el resto */
@@ -586,3 +576,120 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
   .ind-una .book-t{font-size:clamp(.58rem,1.3vh,.74rem);line-height:1.35}
 }
 @media(max-width:768px){.ind-una .book-cierre{padding-right:58px}}
+
+/* Nosotros: muro con todas las fotos de fondo y el texto encima, en una sola pantalla */
+.qs{position:relative;display:flex;align-items:center;justify-content:center;height:calc(100vh - 72px);height:calc(100svh - 72px);overflow:hidden;background:#0c0c0c;color:#fff}
+.qs-txt{position:relative;z-index:2;display:flex;flex-direction:column;gap:clamp(5px,1.3vh,14px);width:min(760px,calc(100% - 28px));max-height:calc(100% - 24px);overflow:auto;padding:clamp(16px,3.5vh,40px) clamp(18px,3vw,48px);background:rgba(8,8,8,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:3px solid var(--hl);box-shadow:0 24px 70px rgba(0,0,0,.7)}
+.qs h1{color:#fff;text-transform:uppercase;letter-spacing:.04em;line-height:1.05;font-size:clamp(1.4rem,min(3vw,5.5vh),2.7rem)}
+.qs-txt p{margin:0;color:#e6e6e6;line-height:1.5;font-size:clamp(.72rem,min(1.75vh,2.6vw),1rem)}
+.qs-txt b{color:#fff}
+.qs-txt .qs-lema{color:#fff;font-weight:700;border-left:4px solid var(--hl);padding-left:12px;font-size:clamp(.85rem,2.2vh,1.2rem)}
+.qs-txt>img{align-self:flex-start;flex:none;width:auto;height:clamp(32px,7vh,66px)}
+.qs-muro{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.qs-col{min-height:0;overflow:hidden}
+.qs-cinta{display:flex;flex-direction:column;animation:qs-sube 90s linear infinite}
+.qs-col:nth-child(2) .qs-cinta{animation-direction:reverse;animation-duration:110s}
+.qs-col:nth-child(3) .qs-cinta{animation-duration:100s}
+.qs-muro:hover .qs-cinta,.qs-muro:focus-within .qs-cinta{animation-play-state:paused}
+@keyframes qs-sube{to{transform:translateY(-50%)}}
+.qs-cinta button{display:block;flex:none;padding:0 0 8px;border:0;background:none;cursor:zoom-in}
+.qs-cinta img{display:block;width:100%;height:auto;transition:filter .3s}
+.qs-cinta button:hover img{filter:brightness(1.2)}
+@media(prefers-reduced-motion:reduce){.qs-cinta{animation:none}.qs-col{overflow-y:auto}}
+.qs-visor{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.94);padding:20px}
+.qs-visor>img{max-width:100%;max-height:100%;object-fit:contain}
+.qs-visor>span{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:.85rem;color:#bbb;pointer-events:none}
+.qs-x{position:absolute;top:12px;right:18px;border:0;background:none;color:#fff;font-size:2.4rem;line-height:1;cursor:pointer}
+
+/* Menu en celular: rayitas chicas que pasan a X, panel que entra de costado y secciones que se despliegan */
+.dd-todas{display:none}
+@media(max-width:900px){
+  .nav .burger{gap:4px;padding:10px 4px}
+  .nav .burger span{width:20px;height:2px;transition:transform .25s,opacity .2s}
+  .nav .burger.x span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .nav .burger.x span:nth-child(2){opacity:0}
+  .nav .burger.x span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .nav .menu{display:flex;position:fixed;top:72px;left:0;right:0;bottom:0;max-height:none;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;gap:0;padding:4px 22px 90px;overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s}
+  .nav .menu.open{transform:none;visibility:visible}
+  .nav .menu>a.hl,.nav .menu .dd>.dd-t{display:flex;align-items:center;justify-content:space-between;width:100%;flex:none;padding:18px 0;border:0;border-bottom:1px solid #262626;font-size:1.05rem}
+  .nav .menu>a.hl.active,.nav .menu .dd>.dd-t.aqui{border-bottom:1px solid var(--hl)}
+  .nav .menu .dd{display:block;flex:none;width:100%;height:auto}
+  .nav .menu .dd>.dd-t::after{display:block;content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .25s}
+  .nav .menu .dd.abierto>.dd-t::after{transform:rotate(225deg)}
+  .nav .menu .dd .dd-m{display:flex;position:static;flex-direction:column;width:auto;max-width:none;margin:0;gap:0;padding:0 0 0 12px;border:0;box-shadow:none;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s,visibility .35s}
+  .nav .menu .dd.abierto .dd-m{max-height:3000px;visibility:visible}
+  .nav .menu .dd.abierto .dd-m.small{padding:8px 0 8px 12px}
+  .nav .menu .dd-m.small .dd-col{gap:14px}
+  .nav .menu .dd-sec{padding:0;border:0}
+  .nav .menu .dd-cat{margin:0;padding:15px 0;font-size:.92rem;border-bottom:1px solid #222}
+  .nav .menu .dd-cat::after{display:none}
+  .nav .menu .dd-cat span{display:block;font-size:0;line-height:1;color:#999;font-weight:400}
+  .nav .menu .dd-cat span::after{content:'+';font-size:1.3rem}
+  .nav .menu .dd-sec.abierto .dd-cat span::after{content:'−'}
+  .nav .menu .dd-groups{display:grid;grid-template-columns:1fr;gap:14px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s,visibility .35s}
+  .nav .menu .dd-sec.abierto .dd-groups{max-height:1500px;visibility:visible;padding:12px 0}
+  .nav .menu .dd-todas{display:block;color:var(--hl);text-transform:none;letter-spacing:0;padding-left:14px}
+}
+
+
+/* Service en celular: poco texto, letra legible y formulario, en una sola pantalla */
+.svc-corto{display:none}
+@media(max-width:820px){
+  .svc-fit{height:auto;padding:10px}
+  .svc-fit .svc-wrap{display:flex;flex-direction:column;gap:8px;height:auto}
+  .svc-fit .svc-wrap h1,.svc-fit .svc-k,.svc-fit .svc-card .svc-largo{display:none}
+  .svc-fit .svc-wrap .svc-card{gap:clamp(8px,1.6vh,16px);padding:clamp(12px,2vh,20px) 14px}
+  .svc-fit .svc-izq,.svc-fit .svc-der{gap:clamp(5px,1vh,10px)}
+  .svc-fit .svc-card h2{font-size:1.4rem;margin:0}
+  .svc-fit .svc-card .svc-corto{display:block;font-size:.9rem;line-height:1.4;margin:0}
+  .svc-fit .svc-card .svc-datos{font-size:.82rem;line-height:1.6;margin:0;border-left:3px solid var(--hl);padding-left:10px}
+  .svc-fit .svc-card .form{grid-template-columns:1fr 1fr;gap:8px}
+  .svc-fit .svc-card .form select{grid-column:auto}
+  .svc-fit .svc-card .form input,.svc-fit .svc-card .form select{min-width:0;width:100%;padding:clamp(8px,1.3vh,12px) 8px;font-size:1rem}
+  .svc-fit .svc-card .form input[name=servicio],.svc-fit .svc-card .form .btn{grid-column:1/-1}
+  .svc-fit .svc-card .form .btn{padding:clamp(10px,1.6vh,15px)}
+}
+
+/* Nosotros en celular: igual, con el panel casi a pantalla completa */
+@media(max-width:820px){
+  .qs{align-items:flex-start;padding-top:10px}
+  .qs-muro{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .qs-cinta button{padding-bottom:4px}
+  .qs-txt{width:calc(100% - 16px);max-height:calc(100% - 92px);padding:12px 14px;gap:clamp(3px,.8vh,9px)}
+  .qs h1{font-size:clamp(1.1rem,3vh,1.6rem)}
+  .qs-txt p{font-size:clamp(.66rem,1.55vh,.86rem);line-height:1.35}
+  .qs-txt .qs-lema{font-size:clamp(.76rem,1.8vh,1rem)}
+  .qs-txt>img{height:28px}
+}
+
+/* Service en compu: el formulario ocupa el mismo alto que el texto (Enviar queda a la altura de Horarios) */
+@media(min-width:821px){.svc-fit .svc-der{justify-content:flex-start;align-self:stretch}.svc-fit .svc-der .form{flex:1;align-content:space-between}}
+
+/* Consultas / formulario en celular: una sola pantalla, campos en dos columnas */
+@media(max-width:768px){
+  .contacto{height:calc(100vh - 72px);height:calc(100svh - 72px);min-height:560px;padding:10px}
+  .contacto .narrow{padding:clamp(14px,2.4vh,24px) 14px}
+  .contacto h2{font-size:1.25rem;margin:0}
+  .contacto .muted{font-size:.85rem;margin-top:4px}
+  .contacto .form{grid-template-columns:1fr 1fr;gap:8px;margin-top:clamp(10px,2vh,18px)}
+  .contacto .form input,.contacto .form select,.contacto .form textarea{min-width:0;width:100%;padding:clamp(9px,1.5vh,14px) 10px;font-size:1rem}
+  .contacto .form select,.contacto .form textarea,.contacto .form .btn{grid-column:1/-1}
+  .contacto .form textarea{min-height:0;height:clamp(58px,10vh,96px);resize:none}
+  .contacto .btn{padding:clamp(11px,1.7vh,16px)}
+}
+
+/* Footer en celular: logo arriba, Motocicletas y Postventa lado a lado, datos abajo */
+@media(max-width:768px){
+  .foot{padding:32px 20px 92px}
+  .foot .foot-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 18px}
+  .foot-in>.foot-brand,.foot .foot-in>.foot-datos{grid-column:1/-1}
+  .foot-in>.foot-brand{align-items:center}
+  .foot-logo{align-self:center;height:56px}
+  .foot .foot-in>.foot-datos{align-items:center;text-align:center;border-top:1px solid #222;padding-top:22px;overflow-wrap:anywhere}
+  .foot .credits{flex-direction:column;align-items:center;text-align:center;gap:8px}
+}
+/* todo el footer centrado en celular, igual que el logo */
+@media(max-width:768px){.foot .foot-in>div{align-items:center;text-align:center}}
+/* Accesorios: el numero nunca se corta; en celular va en su propia linea */
+.btn .tel{white-space:nowrap}
+@media(max-width:768px){.svc-card .btn .tel{display:block;font-size:1.25rem;margin-top:4px;letter-spacing:.02em}.svc-card .btn:has(.tel){align-self:stretch;text-align:center;height:auto;padding:14px 10px}}

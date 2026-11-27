@@ -17,8 +17,20 @@ export default function Navbar() {
   // Al tocar un link del desplegable (modelo de moto, Postventa, "Ver todas") el menu se cierra y no vuelve a abrirse
   // hasta que el mouse salga del menu y vuelva a entrar (si no, queda abierto porque el mouse sigue encima).
   const [cerrado, setCerrado] = useState(false)
+  // En celular las secciones arrancan cerradas y se despliegan al tocarlas (como en el sitio de BAIC)
+  const [sub, setSub] = useState('')
+  const [cat, setCat] = useState('')
+  const esMovil = () => window.matchMedia('(max-width: 900px)').matches
+  const tocarSub = (id) => { setSub(sub === id ? '' : id); setCat('') }
+  const tocarCat = (e, id) => {
+    if (!esMovil()) { close(); return }
+    e.preventDefault()
+    setCat(cat === id ? '' : id)
+  }
   const close = () => {
     setOpen(false)
+    setSub('')
+    setCat('')
     setCerrado(true)
     if (document.activeElement && document.activeElement.blur) document.activeElement.blur()
   }
@@ -26,16 +38,17 @@ export default function Navbar() {
     <header className="nav">
       <div className="nav-in">
         <Link to="/" className="logo" onClick={close}><img src="/img/logo-triumph-blanco.png" alt="Triumph" /></Link>
-        <button className="burger" aria-label="Menú" onClick={() => setOpen(!open)}><span /><span /><span /></button>
+        <button className={open ? 'burger x' : 'burger'} aria-label="Menú" aria-expanded={open} onClick={() => setOpen(!open)}><span /><span /><span /></button>
         <nav className={(open ? 'menu open' : 'menu') + (cerrado ? ' dd-off' : '')} onMouseLeave={() => setCerrado(false)}>
           {mostrarOfertas && <NavLink to="/ofertas" className={({ isActive }) => (isActive ? 'hl active oferta-nav' : 'hl oferta-nav')} onClick={close}>Ofertas</NavLink>}
-          <div className="dd dd-wide">
-            <span className={enMotos ? 'dd-t aqui' : 'dd-t'}>Motos</span>
+          <div className={sub === 'motos' ? 'dd dd-wide abierto' : 'dd dd-wide'}>
+            <span className={enMotos ? 'dd-t aqui' : 'dd-t'} onClick={() => tocarSub('motos')}>Motos</span>
             <div className="dd-m mega">
               {secciones.map((sec) => (
-                <section key={sec.cat} className="dd-sec">
-                  <Link to={sec.to} className={pathname === sec.to || pathname.startsWith(sec.to + '/') ? 'dd-cat aqui' : 'dd-cat'} onClick={close}>{sec.cat}<span aria-hidden="true">Ver todas →</span></Link>
+                <section key={sec.cat} className={cat === sec.cat ? 'dd-sec abierto' : 'dd-sec'}>
+                  <Link to={sec.to} className={pathname === sec.to || pathname.startsWith(sec.to + '/') ? 'dd-cat aqui' : 'dd-cat'} onClick={(e) => tocarCat(e, sec.cat)}>{sec.cat}<span aria-hidden="true">Ver todas →</span></Link>
                   <div className="dd-groups">
+                    <Link to={sec.to} className="dd-todas" onClick={close}>Ver todas →</Link>
                     {sec.grupos.map(([titulo, slugs]) => (
                       <div key={titulo} className="dd-col">
                         <span className="dd-h">{titulo}</span>
@@ -52,8 +65,8 @@ export default function Navbar() {
               ))}
             </div>
           </div>
-          <div className="dd">
-            <span className={enPost ? 'dd-t aqui' : 'dd-t'}>Postventa</span>
+          <div className={sub === 'post' ? 'dd abierto' : 'dd'}>
+            <span className={enPost ? 'dd-t aqui' : 'dd-t'} onClick={() => tocarSub('post')}>Postventa</span>
             <div className="dd-m small">
               <div className="dd-col">
                 <Link to="/service" className={cur('/service')} onClick={close}>Service</Link>

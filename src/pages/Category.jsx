@@ -13,9 +13,9 @@ export default function Category({ cat }) {
     <>
       <section className="cat-full" style={{ '--bg': `url(${c.hero})` }}>
         <h1>{c.titulo}</h1>
-        <div className="cat-cards">
+        {lista.length > 0 && <div className="cat-cards">
           {lista.map((m) => <BikeCard key={m.slug} m={m} foto={c.fotos?.[m.slug]} />)}
-        </div>
+        </div>}
       </section>
       <section className="cat-lista">
         <h2>Todos los modelos {c.titulo}</h2>
@@ -23,9 +23,11 @@ export default function Category({ cat }) {
           {grupos.map(([titulo, ms]) => (
             <div key={titulo} className="cat-lista-c">
               <h3>{titulo}</h3>
-              {ms.map(([nombre, sl]) => {
+              {ms.map(([nombre, sl, pdf]) => {
                 const m = sl && models.find((x) => x.slug === sl)
-                return m ? <Link key={nombre} to={modelPath(m)}>{nombre}</Link> : <span key={nombre}>{nombre}</span>
+                if (m) return <Link key={nombre} to={modelPath(m)}>{nombre}</Link>
+                if (pdf) return <a key={nombre} href={pdf} target="_blank" rel="noreferrer">{nombre} <small>(ficha PDF)</small></a>
+                return <span key={nombre}>{nombre}</span>
               })}
             </div>
           ))}
