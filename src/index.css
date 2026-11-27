@@ -693,3 +693,35 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 /* Accesorios: el numero nunca se corta; en celular va en su propia linea */
 .btn .tel{white-space:nowrap}
 @media(max-width:768px){.svc-card .btn .tel{display:block;font-size:1.25rem;margin-top:4px;letter-spacing:.02em}.svc-card .btn:has(.tel){align-self:stretch;text-align:center;height:auto;padding:14px 10px}}
+/* Categoria sin motos en stock: cartel centrado sobre la foto */
+.cat-prox{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.cat-prox p{margin:0;font-size:clamp(1.4rem,3.6vw,2.6rem);font-weight:700;text-transform:uppercase;letter-spacing:.08em;line-height:1.2}
+.cat-prox span{color:#ddd}
+.cat-prox .btn{margin-top:8px;background:var(--hl);color:#fff;border-color:var(--hl)}
+
+/* Listado de modelos: una fila por familia y cada modelo como boton (con pagina = lleno, sin pagina = punteado) */
+.cat-lista .cat-lista-g{display:block;max-width:1100px}
+.cat-lista .cat-lista-c{display:grid;grid-template-columns:200px minmax(0,1fr);flex-direction:row;align-items:center;gap:10px;padding:18px 0;border-top:1px solid #262626}
+.cat-lista .cat-lista-c h3{grid-column:1;margin:0;border-left:4px solid var(--hl);padding-left:12px}
+.cat-lista .cat-lista-c{grid-auto-flow:row}
+.cat-lista .cat-modelos{display:flex;flex-wrap:wrap;gap:10px}
+.cat-lista .cat-modelos>*{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #444;font-size:.92rem;line-height:1.2}
+.cat-lista .cat-modelos>a{color:#fff;background:#181818;transition:background .2s,border-color .2s}
+.cat-lista .cat-modelos>a::after{content:"›";color:var(--hl);font-size:1.2rem;line-height:.8}
+.cat-lista .cat-modelos>a:hover{background:var(--hl);border-color:var(--hl)}
+.cat-lista .cat-modelos>a:hover::after{color:#fff}
+.cat-lista .cat-modelos>span{color:#777;border-style:dashed;border-color:#333}
+.cat-lista .cat-modelos small{font-size:.68rem;font-weight:700;color:var(--hl)}
+.cat-lista .cat-modelos>a:hover small{color:#fff}
+@media(max-width:768px){.cat-lista .cat-lista-c{grid-template-columns:1fr;gap:12px;padding:16px 0}.cat-lista .cat-modelos{gap:8px}.cat-lista .cat-modelos>*{padding:9px 12px;font-size:.84rem}}
+
+/* Nosotros en celular: panel corto y centrado, se ven mas las fotos */
+@media(max-width:820px){
+  .qs{align-items:center;padding-top:0}
+  .qs .qs-txt{width:calc(100% - 44px);max-height:calc(100% - 32px);padding:22px 20px;gap:14px;align-items:center;text-align:center}
+  .qs-txt .qs-largo{display:none}
+  .qs h1{font-size:1.6rem}
+  .qs-txt p{font-size:.92rem;line-height:1.5}
+  .qs-txt .qs-lema{font-size:1rem;border-left:0;padding:0 0 10px;border-bottom:3px solid var(--hl)}
+  .qs-txt>img{align-self:center;height:46px}
+}

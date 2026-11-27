@@ -65,10 +65,10 @@ export default function Nosotros() {
         <h1>¿Quiénes somos?</h1>
         <p className="qs-lema">Grupo Jack es MOVILIDAD.</p>
         <p>Iniciamos nuestro camino en 1983 con BS AS CARS que rápidamente se transformó en sinónimo de AUTOS USADOS PREMIUM.</p>
-        <p>Actualmente gestionamos concesionarios oficiales de 13 marcas de autos y camiones: Peugeot, Fiat, Renault, Kia, Citroën, Jeep, RAM, DS, Fotón, Zanella, Mitsubishi, DFSK y BYD.</p>
-        <p>Y también tenemos 11 concesionarios oficiales de diferentes marcas de motos: Triumph, Kawasaki, Bajaj, Corven, Kymco, CF Moto, Vespa, Piaggio, Moto Guzzi y Aprilia.</p>
-        <p>Ofrecemos a nuestros Clientes los más altos estándares de calidad en los servicios de ventas, postventa, accesorios y repuestos.</p>
-        <p>Contamos con más de 600 colaboradores que con su profesionalismo y dedicación nos ayudan a cumplir con todos los objetivos propuestos.</p>
+        <p className="qs-largo">Actualmente gestionamos concesionarios oficiales de 13 marcas de autos y camiones: Peugeot, Fiat, Renault, Kia, Citroën, Jeep, RAM, DS, Fotón, Zanella, Mitsubishi, DFSK y BYD.</p>
+        <p className="qs-largo">Y también tenemos 11 concesionarios oficiales de diferentes marcas de motos: Triumph, Kawasaki, Bajaj, Corven, Kymco, CF Moto, Vespa, Piaggio, Moto Guzzi y Aprilia.</p>
+        <p className="qs-largo">Ofrecemos a nuestros Clientes los más altos estándares de calidad en los servicios de ventas, postventa, accesorios y repuestos.</p>
+        <p className="qs-largo">Contamos con más de 600 colaboradores que con su profesionalismo y dedicación nos ayudan a cumplir con todos los objetivos propuestos.</p>
         <p><b>Somos GRUPO JACK, somos MOVILIDAD… ¡y VAMOS POR MÁS!</b></p>
         <img src="/img/logo-grupo-jack-blanco.png" alt="Grupo Jack" />
       </div>
