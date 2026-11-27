@@ -90,7 +90,7 @@ export default function FichaCompleta({ m, f, hero, botones, titCifras, stats, s
   }
   const [s1, s2] = secs
   return (
-    <div className={sinTira ? 'fh-compacto' : undefined}>
+    <div className={[sinTira && 'fh-compacto', f.entera && 'fh-entera'].filter(Boolean).join(' ') || undefined}>
       <div className="fh-pantalla">
         <section className="fh-hero" style={{ '--bg': `url(${f.hero})`, '--bgm': `url(${f.heroMovil || f.hero})`, '--bgc': f.colorMovil || '#222', '--am': f.aspectoMovil || 0.8, '--px': f.posMovil || '50%' }}>
           <div className="fh-hero-in">
@@ -108,7 +108,7 @@ export default function FichaCompleta({ m, f, hero, botones, titCifras, stats, s
         </div>}
       </div>
 
-      <div className={sinTira ? 'fh-pantalla fh-cifras-p sin-tira' : 'fh-pantalla fh-cifras-p'}>
+      <div className={`fh-pantalla fh-cifras-p${sinTira ? ' sin-tira' : ''}${stats.length === 0 ? ' sin-cifras' : ''}`}>
         {stats.length > 0 && (
           <section className="fh-cifras">
             <h2>{titCifras || `${m.name} en cifras`}</h2>

@@ -20,7 +20,7 @@ export default function Category({ cat }) {
             <Link to="/consultas" className="btn red">Consultar</Link>
           </div>
         )}
-        {lista.length > 0 && <div className="cat-cards">
+        {lista.length > 0 && <div className={lista.length > 8 ? 'cat-cards muchas' : 'cat-cards'}>
           {lista.map((m) => <BikeCard key={m.slug} m={m} foto={c.fotos?.[m.slug]} />)}
         </div>}
       </section>

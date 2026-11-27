@@ -13,11 +13,12 @@ export const dealer = {
   mapa: 'https://www.google.com/maps/search/?api=1&query=Lola+Mora+420+Puerto+Madero+CABA',
   tallerDireccion: 'Lola Mora 440, Puerto Madero, CABA',
   tallerTelefono: '+54 9 11 2407-6907',
+  tallerWhatsapp: '5491124076907', // postventa: turnos de service y accesorios
   tallerHorarios: 'Lunes a viernes: de 9:30 a 17 hs',
   facebook: 'https://www.facebook.com/people/Triumph-Puerto-Madero/61591247762316/?checkpoint_src=any',
   horarios: ['Lunes a viernes: 9 a 19 hs', 'Sábados y feriados: 9 a 14 hs'],
   telefono: '+54 9 11 2167-8119',
   instagram: 'https://www.instagram.com/triumph.madero/',
   youtube: 'https://www.youtube.com/@OfficialTriumph',
-  formEndpoint: '', // URL de Formspree (https://formspree.io/f/xxxx). Si esta vacio, el formulario abre WhatsApp.
+  formEndpoint: '', // URL de Formspree (https://formspree.io/f/xxxx). Si esta vacio, los formularios abren WhatsApp (consultas a ventas, turnos al taller).
 }

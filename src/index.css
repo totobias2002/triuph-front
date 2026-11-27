@@ -442,7 +442,7 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 @media(max-width:900px){
   /* celular: la foto arriba (recortada al sujeto: persona + moto) y el titulo debajo, sobre fondo del mismo tono */
   .fh-hero{background:var(--bgc,#222);flex-direction:column;justify-content:flex-start;align-items:stretch;padding:0}
-  .fh-hero::before{content:'';display:block;flex:0 0 auto;width:100%;aspect-ratio:var(--am,1.15);max-height:62%;background:linear-gradient(to top,var(--bgc,#222),transparent 14%),var(--bgm) var(--px,50%) 0/cover no-repeat}
+  .fh-hero::before{content:'';display:block;flex:0 0 auto;width:100%;aspect-ratio:var(--am,1.15);max-height:62%;background:var(--bgm) var(--px,50%) 0/cover no-repeat;-webkit-mask-image:linear-gradient(#000 62%,rgba(0,0,0,.82) 74%,rgba(0,0,0,.48) 85%,rgba(0,0,0,.18) 93%,transparent);mask-image:linear-gradient(#000 62%,rgba(0,0,0,.82) 74%,rgba(0,0,0,.48) 85%,rgba(0,0,0,.18) 93%,transparent)}
   .fh-hero-in{flex:1;justify-content:center;padding:10px 20px}
   .fh-hero p{font-size:clamp(1.7rem,8vw,3rem)}
   .fh-bar a{font-size:.7rem;gap:6px;padding:14px 6px}
@@ -724,4 +724,59 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
   .qs-txt p{font-size:.92rem;line-height:1.5}
   .qs-txt .qs-lema{font-size:1rem;border-left:0;padding:0 0 10px;border-bottom:3px solid var(--hl)}
   .qs-txt>img{align-self:center;height:46px}
+}
+
+/* Indumentaria en celular: las fotos son lo principal (mas de media pantalla) y la card queda corta abajo */
+@media(max-width:768px){
+  .ind-una{grid-template-rows:auto minmax(0,1fr)}
+  .ind-una .book{padding:10px 0 0}
+  .ind-una .book-g{gap:8px;padding:0 20px 10px}
+  .ind-una .book-f,.ind-una .book-f:nth-child(even){margin-top:0;height:54vh;height:54svh;width:36vh;width:36svh}
+  .ind-una .svc-bg{padding:8px 14px}
+  .ind-una .svc-wrap{gap:6px}
+  .ind-una .svc-card{align-items:center;text-align:center;gap:8px;padding:clamp(10px,1.8vh,18px) 16px}
+  .ind-una .svc-card h2{display:none}
+  .ind-una .svc-card p{font-size:clamp(.74rem,1.7vh,.9rem);line-height:1.4;margin:0}
+  .ind-una .svc-card .btn{align-self:center}
+}
+
+/* Aviso despues de mandar un formulario por WhatsApp */
+.ok a{display:block;margin-top:10px;color:var(--hl);text-decoration:underline}
+.contacto .muted .tel{display:block;color:inherit;font-weight:700;white-space:nowrap}
+
+/* Categorias con muchas motos (Classics): 5 columnas en compu y 2 en celular, para que las fotos se vean */
+.cat-cards.muchas{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,18px)}
+.cat-cards.muchas .bcard:last-child:nth-child(odd){grid-column:auto}
+.cat-cards.muchas .bcard h3{font-size:clamp(.9rem,1.4vw,1.25rem)}
+.cat-cards.muchas .bcard i{width:48px}
+@media(max-width:900px){
+  .cat-cards.muchas{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .cat-cards.muchas .bcard h3{font-size:clamp(.85rem,3.8vw,1.1rem)}
+  .cat-cards.muchas .bcard-t{padding:0 8px;gap:8px}
+}
+
+/* Motos sin cifras (todavia sin ficha tecnica): solo la tira de fotos, sin hueco */
+.fh-pantalla.fh-cifras-p.sin-cifras{height:auto;min-height:0}
+.fh-cifras-p.sin-cifras .fh-tira-w{flex:none;height:clamp(240px,60vh,560px)}
+
+/* Fichas en celular: el boton de WhatsApp no tapa "Pedir presupuesto" */
+@media(max-width:768px){.fh-bar{padding-right:70px}}
+/* Fichas con "entera": en celular la moto se ve completa (tira de a una foto y sin recortes) */
+@media(max-width:768px){
+  .fh-entera .fh-tira{grid-auto-columns:100%}
+  .fh-entera .fh-cifras-p .fh-tira-w{flex:none;height:66.7vw}
+  .fh-entera .fh-tira{grid-template-rows:100%}
+  .fh-entera .fh-tira img{object-fit:contain;background:#111;min-height:0}
+  .fh-entera .fh-bloque img{aspect-ratio:auto;height:auto}
+  .fh-entera .fh-cifras-p{height:auto;min-height:0}
+  .fh-entera .fh-cifras{flex:none;padding:40px 16px}
+}
+
+/* Fichas en celular: menos blanco. La moto de estudio va sobre una banda gris, mas grande y sin tanto aire */
+@media(max-width:768px){
+  .fh-bloque,.fh-bloque.rev{padding-top:22px;padding-bottom:26px}
+  .fh-bloque.rev{background:#e7e5e1;gap:8px;padding-top:14px}
+  .fh-bloque.rev img,.fh-bloque.rev .fh-moto{background:transparent;mix-blend-mode:multiply}
+  .fh-bloque.rev .fh-moto{aspect-ratio:1.65/1}
+  .fh-bloque.rev>img{aspect-ratio:3/2;height:auto}
 }

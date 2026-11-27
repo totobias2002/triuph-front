@@ -2,6 +2,78 @@
 // si no, usa el diseño simple de siempre (Model.jsx). Para agregar otra moto: copiar este bloque y cambiar las fotos
 // (poner los archivos en /public/img/). 'efecto' = faro y humo de la moto de la 2da seccion. 'video' = id de YouTube (se carga recien al tocar play).
 export const fichas = {
+  'tiger-sport-660-g2': {
+    hero: '/img/ts6g2-hero.jpg',
+    heroMovil: '/img/ts6g2-izq.jpg',
+    colorMovil: '#68696c',
+    aspectoMovil: 1.38,
+    posMovil: '50%',
+    tira: ['/img/ts6g2-tira-1.jpg', '/img/ts6g2-tira-2.jpg', '/img/ts6g2-tira-3.jpg', '/img/ts6g2-tira-4.jpg', '/img/ts6g2-tira-5.jpg', '/img/ts6g2-tira-6.jpg'],
+    izq: '/img/ts6g2-izq.jpg',
+    ancha: '/img/ts6g2-ancha.jpg',
+    roja: '/img/ts6g2-roja.jpg',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
+  'tiger-900-gt-aragon-edition': {
+    hero: '/img/t9gta-hero.jpg',
+    heroMovil: '/img/t9gta-hero.jpg',
+    colorMovil: '#4a4846',
+    aspectoMovil: 1.38,
+    posMovil: '55%',
+    tira: ['/img/t9gta-tira-1.jpg', '/img/t9gta-tira-2.jpg', '/img/t9gta-tira-3.jpg', '/img/t9gta-tira-4.jpg'],
+    izq: '/img/t9gta-izq.jpg',
+    ancha: '/img/t9gta-ancha.jpg',
+    roja: '/img/tiger-900-gt-aragon-0.png',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
+  'tiger-900-rally-aragon-edition': {
+    hero: '/img/t9ra-hero.jpg',
+    heroMovil: '/img/t9ra-hero.jpg',
+    colorMovil: '#1f1812',
+    aspectoMovil: 1.38,
+    posMovil: '50%',
+    tira: ['/img/t9ra-tira-1.jpg', '/img/t9ra-tira-2.jpg', '/img/t9ra-tira-3.jpg'],
+    izq: '/img/t9ra-izq.jpg',
+    ancha: '/img/t9ra-ancha.jpg',
+    roja: '/img/t9ra-roja.jpg',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
+  'bonneville-speedmaster': {
+    hero: '/img/sm12-hero.jpg',
+    heroMovil: '/img/sm12-hero.jpg',
+    colorMovil: '#5e4d3e',
+    aspectoMovil: 1.38,
+    posMovil: '40%',
+    tira: ['/img/sm12-tira-1.jpg', '/img/sm12-tira-2.jpg', '/img/sm12-tira-3.jpg', '/img/sm12-tira-4.jpg', '/img/sm12-tira-5.jpg', '/img/sm12-tira-6.jpg'],
+    izq: '/img/sm12-izq.jpg',
+    ancha: '/img/sm12-ancha.jpg',
+    roja: '/img/speedmaster-0.png',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
+  'speed-twin-1200': {
+    hero: '/img/st12-hero.jpg',
+    heroMovil: '/img/st12-ancha.jpg',
+    colorMovil: '#7c6c59',
+    aspectoMovil: 1.38,
+    posMovil: '50%',
+    tira: ['/img/st12-tira-1.jpg', '/img/st12-tira-2.jpg', '/img/st12-tira-3.jpg', '/img/st12-tira-4.jpg'],
+    izq: '/img/st12-izq.jpg',
+    ancha: '/img/st12-ancha.jpg',
+    roja: '/img/speed-twin-1200-0.png',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
+  'scrambler-900': {
+    hero: '/img/sc9-hero.jpg',
+    heroMovil: '/img/sc9-hero.jpg',
+    colorMovil: '#8c7a5d',
+    aspectoMovil: 1.38,
+    posMovil: '50%',
+    tira: ['/img/sc9-tira-1.jpg', '/img/sc9-tira-2.jpg', '/img/sc9-tira-3.jpg', '/img/sc9-tira-4.jpg'],
+    izq: '/img/sc9-izq.jpg',
+    ancha: '/img/sc9-ancha.jpg',
+    roja: '/img/scrambler-900-0.png',
+    entera: true, // en celular las fotos se ven completas, sin recortar la moto
+  },
   'bonneville-t100': {
     hero: '/img/card-bonneville-t100.avif',
     heroMovil: '/img/t100-izq.avif', // en celular: foto vertical con la moto y la persona completas
@@ -57,7 +129,7 @@ export const fichas = {
     heroMovil: '/img/s400x-hero.jpg', // misma foto que la original, entera (sin recortar)
     colorMovil: '#1a1a1a',
     aspectoMovil: 1.15,
-    posMovil: '55%',
+    posMovil: '22%',
     tira: ['/img/s400x-tira-1.jpg', '/img/s400x-tira-2.jpg', '/img/s400x-tira-3.jpg', '/img/s400x-tira-4.jpg', '/img/s400x-tira-5.jpg', '/img/s400x-tira-6.jpg'],
     izq: '/img/s400x-izq.avif',
     ancha: '/img/s400x-ancha.avif',
@@ -80,11 +152,11 @@ export const fichas = {
   },
   'tracker-400': {
     // La portada es la foto que ya tenia nuestra pagina (pedido del usuario), no la del original
-    hero: '/img/tracker-400-1.jpg',
-    heroMovil: '/img/tracker-400-1.jpg',
-    colorMovil: '#1a1a1a',
-    aspectoMovil: 1.15,
-    posMovil: '50%',
+    hero: '/img/tr4-portada.jpg',
+    heroMovil: '/img/tr4-portada.jpg',
+    colorMovil: '#332e32',
+    aspectoMovil: 1.38,
+    posMovil: '55%',
     tira: ['/img/tr400-tira-1.png', '/img/tr400-tira-2.jpg', '/img/tr400-tira-3.jpg'],
     izq: '/img/tracker-400-2.jpg',
     ancha: '/img/tr400-ancha.jpg',
@@ -93,11 +165,11 @@ export const fichas = {
   },
   'thruxton-400': {
     // Igual que la Tracker 400: portada y foto de la seccion 1 = fotos que ya tenia nuestra pagina (pedido del usuario)
-    hero: '/img/thruxton-400-1.jpg',
-    heroMovil: '/img/thruxton-400-1.jpg',
-    colorMovil: '#1a1a1a',
-    aspectoMovil: 1.15,
-    posMovil: '50%',
+    hero: '/img/thx4-portada.jpg',
+    heroMovil: '/img/thx4-portada.jpg',
+    colorMovil: '#837d76',
+    aspectoMovil: 1.38,
+    posMovil: '60%',
     tira: ['/img/th400-tira-1.png', '/img/th400-tira-2.jpg', '/img/th400-tira-3.jpg'],
     izq: '/img/thruxton-400-2.jpg',
     ancha: '/img/th400-ancha.jpg',
@@ -110,7 +182,7 @@ export const fichas = {
     heroMovil: '/img/sp400-hero.jpg',
     colorMovil: '#2b2622',
     aspectoMovil: 1.15,
-    posMovil: '70%',
+    posMovil: '78%',
     tira: ['/img/sp400-tira-1.avif', '/img/sp400-tira-2.avif', '/img/sp400-tira-3.avif', '/img/sp400-tira-4.avif', '/img/sp400-tira-5.jpg', '/img/sp400-tira-6.jpg'],
     izq: '/img/sp400-izq.avif',
     ancha: '/img/sp400-ancha.avif',
@@ -152,7 +224,7 @@ export const fichas = {
     heroMovil: '/img/s765-hero.avif',
     colorMovil: '#625a50',
     aspectoMovil: 1.15,
-    posMovil: '55%',
+    posMovil: '62%',
     tira: ['/img/s765-tira-1.avif', '/img/s765-tira-2.avif', '/img/s765-tira-3.avif', '/img/s765-tira-4.avif', '/img/s765-tira-5.avif', '/img/s765-tira-6.avif'],
     izq: '/img/s765-tira-5.avif', // en el original la foto de la 1ra seccion es la misma que la 5ta de la tira
     // la moto entera esta en la 1ra seccion (la 2da es una foto de piloto): el arranque va en la 1ra
@@ -179,10 +251,10 @@ export const fichas = {
   'tiger-900': {
     // Portada = la foto que ya tenia nuestra pagina (pedido del usuario; la del original es otra, en public/img no se bajo).
     // Casi todas las fotos ya estaban en /img (tiger-900-0..4): eran las mismas del original.
-    hero: '/img/tiger-900-4.jpg',
-    heroMovil: '/img/tiger-900-4.jpg',
-    colorMovil: '#6b5a48',
-    aspectoMovil: 1,
+    hero: '/img/t900-portada.jpg',
+    heroMovil: '/img/t900-portada.jpg',
+    colorMovil: '#756a5e',
+    aspectoMovil: 1.0,
     posMovil: '50%',
     tira: ['/img/tiger-900-0.jpg', '/img/tiger-900-1.jpg', '/img/tiger-900-2.jpg'],
     izq: '/img/tiger-900-3.png', // moto de perfil sin fondo: aca va el arranque
@@ -251,11 +323,11 @@ export const fichas = {
   'tiger-1200-gt-pro': {
     // La foto de portada que tenia nuestra pagina es un estudio con fondo blanco (el texto no se leeria): portada = la del original.
     // Casi todas las fotos ya estaban en /img (tiger-1200-gt-pro-0..4); la foto ancha, la 2da seccion y el video son los mismos de la Rally Pro.
-    hero: '/img/card-tiger-1200.avif',
-    heroMovil: '/img/card-tiger-1200.avif',
-    colorMovil: '#4a4136',
-    aspectoMovil: 1.5,
-    posMovil: '40%',
+    hero: '/img/g12-portada.jpg',
+    heroMovil: '/img/g12-portada.jpg',
+    colorMovil: '#413f39',
+    aspectoMovil: 1.38,
+    posMovil: '50%',
     tira: ['/img/tiger-1200-gt-pro-0.avif', '/img/tiger-1200-gt-pro-1.avif', '/img/tiger-1200-gt-pro-2.avif', '/img/tiger-1200-gt-pro-3.avif', '/img/tiger-1200-gt-pro-4.avif', '/img/g12-tira-6.avif'],
     izq: '/img/g12-izq.avif', // moto blanca de perfil sin fondo: aca va el arranque
     efectoIzq: { ar: 1.749, fx: 71.5, fy: 38.9, sx: 24.5, sy: 45 },
@@ -266,11 +338,11 @@ export const fichas = {
   'tiger-1200-rally-explorer': {
     // La foto de portada que tenia nuestra pagina es un detalle de estudio con fondo blanco (el texto no se leeria): portada = la del original
     // (la misma de las otras Tiger 1200). Las 5 primeras fotos de la tira ya estaban en /img (tiger-1200-rally-explorer-0..4).
-    hero: '/img/card-tiger-1200.avif',
-    heroMovil: '/img/card-tiger-1200.avif',
-    colorMovil: '#4a4136',
-    aspectoMovil: 1.5,
-    posMovil: '40%',
+    hero: '/img/re12-portada-compu.jpg',
+    heroMovil: '/img/re12-portada.jpg',
+    colorMovil: '#6a4c36',
+    aspectoMovil: 1.38,
+    posMovil: '65%',
     tira: ['/img/tiger-1200-rally-explorer-0.avif', '/img/tiger-1200-rally-explorer-1.avif', '/img/tiger-1200-rally-explorer-2.avif', '/img/tiger-1200-rally-explorer-3.avif', '/img/tiger-1200-rally-explorer-4.avif', '/img/re12-tira-6.avif'],
     izq: '/img/re12-izq.avif', // moto blanca de perfil sin fondo: aca va el arranque
     efectoIzq: { ar: 1.749, fx: 71.5, fy: 35.9, sx: 23.5, sy: 44.7 },
@@ -308,11 +380,11 @@ export const fichas = {
   'tiger-sport-660': {
     // Portada = la del original (card-tiger-sport-660, la de la tarjeta de Adventure); la de nuestra pagina era un detalle de estudio blanco.
     // Las 5 primeras fotos de la tira ya estaban en /img (tiger-sport-660-0..4).
-    hero: '/img/card-tiger-sport-660.avif',
-    heroMovil: '/img/card-tiger-sport-660.avif',
-    colorMovil: '#2a2d33',
-    aspectoMovil: 1.6,
-    posMovil: '45%',
+    hero: '/img/ts6-portada.jpg',
+    heroMovil: '/img/ts6-portada.jpg',
+    colorMovil: '#70716e',
+    aspectoMovil: 1.38,
+    posMovil: '55%',
     tira: ['/img/tiger-sport-660-0.avif', '/img/tiger-sport-660-1.avif', '/img/tiger-sport-660-2.avif', '/img/tiger-sport-660-3.avif', '/img/tiger-sport-660-4.avif', '/img/ts6-tira-6.avif'],
     izq: '/img/ts6-izq.avif', // moto negra de perfil con fondo blanco: aca va el arranque
     efectoIzq: { ar: 1.762, fx: 73.5, fy: 33, sx: 38, sy: 74, fit: true },

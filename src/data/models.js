@@ -1155,7 +1155,6 @@ export const models = [
   ],
   "intro": [
    "La Rally Explorer viene repleta de tecnología que te hará disfrutar al máximo de cada viaje. Incluye puños y asientos calefactables, control de velocidad y espacio de almacenamiento bajo el asiento con una toma de corriente USB.",
-   "Como perfecto punto de entrada a la gama Triumph, la Tiger Sport 660 admite un kit opcional de limitación para el carné A2 que se puede retirar fácilmente para devolver a la moto toda su potencia al obtener el A. Es tan accesible como divertida de conducir."
   ],
   "specs": [
    "Motor",
@@ -1246,12 +1245,6 @@ export const models = [
    {
     "t": "h",
     "v": "GARANTÍA DE 3 AÑOS SIN LÍMITE DE KILOMETRAJE"
-   },
-   {
-    "t": "p",
-    "v": [
-     "Como perfecto punto de entrada a la gama Triumph, la Tiger Sport 660 admite un kit opcional de limitación para el carné A2 que se puede retirar fácilmente para devolver a la moto toda su potencia al obtener el A. Es tan accesible como divertida de conducir."
-    ]
    }
   ]
  },
@@ -1474,7 +1467,7 @@ export const models = [
   ],
   "intro": [
    "El nuevo modelo de acceso, con las prestaciones y la respuesta del motor tricilíndrico, la espectacular presencia de las Tiger y un increíble confort, capacidades y versatilidad.",
-   "Como perfecto punto de entrada a la gama Triumph, la Tiger Sport 660 admite un kit opcional de limitación para el carné A2 que se puede retirar fácilmente para devolver a la moto toda su potencia al obtener el A. Es tan accesible como divertida de conducir."
+   "La Tiger Sport 660 es tan accesible como divertida de conducir."
   ],
   "specs": [
    "Motor",
@@ -1564,12 +1557,12 @@ export const models = [
    },
    {
     "t": "h",
-    "v": "Apta para el A2"
+    "v": "Tiger Sport 660"
    },
    {
     "t": "p",
     "v": [
-     "Como perfecto punto de entrada a la gama Triumph, la Tiger Sport 660 admite un kit opcional de limitación para el carné A2 que se puede retirar fácilmente para devolver a la moto toda su potencia al obtener el A. Es tan accesible como divertida de conducir."
+     "La Tiger Sport 660 es tan accesible como divertida de conducir."
     ]
    }
   ]
@@ -2548,6 +2541,531 @@ export const models = [
     "t": "p",
     "v": [
      "La silueta y el estilo original de la legendaria Bonneville, con un moderno acabado premium. Mejores capacidades. Carácter sin concesiones."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bonneville-speedmaster",
+  "cat": "Classics",
+  "name": "Bonneville Speedmaster",
+  "images": [
+   "/img/speedmaster-0.png",
+   "/img/speedmaster-1.png",
+   "/img/sm12-hero.jpg"
+  ],
+  "intro": [
+   "La Speedmaster combina la línea clásica de la familia Bonneville con una postura relajada, pensada para disfrutar la ruta.",
+   "Su motor bicilíndrico de 1200 cc entrega 106 Nm de par a 4000 rpm, con empuje desde abajo y escape cromado 2 en 2."
+  ],
+  "specs": [
+   "Motor",
+   "Bicilíndrico en paralelo calado a 270°. Refrigeración líquida. 8 válvulas. Mono-árbol de levas (SOHC)",
+   "Cilindrada",
+   "1200 cc",
+   "Diámetro",
+   "97.6 mm",
+   "Carrera",
+   "80 mm",
+   "Relación de compresión",
+   "10:1",
+   "Potencia máxima CE",
+   "78 CV (57.5 kW) @ 6100 rpm",
+   "Par máximo CE",
+   "106 Nm @ 4000 rpm",
+   "Alimentación",
+   "Inyección electrónica secuencial multi-punto",
+   "Escape",
+   "Sistema de escape 2 en 2 de acero inoxidable cromado con dos silenciadores",
+   "Transmisión final",
+   "Cadena",
+   "Embrague",
+   "Multidisco bañado en aceite. Asistido",
+   "Caja de cambios",
+   "6 velocidades",
+   "Mantenimiento",
+   "Cada 16.000 km o 12 meses, lo que ocurra primero",
+   "Garantía",
+   "2 años"
+  ],
+  "pdf": "/docs/fichas/ficha-boneville-speedmaster.pdf",
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Bonneville Speedmaster"
+   },
+   {
+    "t": "h",
+    "v": "Estilo custom clásico"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "LA SPEEDMASTER EN CIFRAS"
+   },
+   {
+    "t": "stat",
+    "n": "1200",
+    "pre": "",
+    "suf": "",
+    "label": "CC MOTOR"
+   },
+   {
+    "t": "stat",
+    "n": "106",
+    "pre": "",
+    "suf": "",
+    "label": "NM PAR MÁXIMO"
+   },
+   {
+    "t": "stat",
+    "n": "78",
+    "pre": "",
+    "suf": "",
+    "label": "CV POTENCIA MÁXIMA"
+   },
+   {
+    "t": "stat",
+    "n": "16000",
+    "pre": "",
+    "suf": "",
+    "label": "KMS INTERVALO DE MANTENIMIENTO"
+   },
+   {
+    "t": "h",
+    "v": "CUSTOM CON CARÁCTER"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Speedmaster combina la línea clásica de la familia Bonneville con una postura relajada, pensada para disfrutar la ruta."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "BONNEVILLE SPEEDMASTER"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Su motor bicilíndrico de 1200 cc entrega 106 Nm de par a 4000 rpm, con empuje desde abajo y escape cromado 2 en 2."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "speed-twin-1200",
+  "cat": "Classics",
+  "name": "Speed Twin 1200",
+  "images": [
+   "/img/speed-twin-1200-0.png",
+   "/img/speed-twin-1200-1.png",
+   "/img/st12-hero.jpg"
+  ],
+  "intro": [
+   "La Speed Twin 1200 une el estilo clásico de Triumph con una parte ciclo deportiva.",
+   "Motor bicilíndrico de 1200 cc con 112 Nm de par, horquilla Marzocchi de 43 mm y frenos delanteros Brembo M50 de doble disco."
+  ],
+  "specs": [
+   "Motor",
+   "Bicilíndrico en paralelo calado a 270º, 8 válvulas, SOHC. Refrigeración líquida.",
+   "Cilindrada",
+   "1200 cc",
+   "Potencia máxima CE",
+   "98.6 bhp (73.6 kW) @ 7250 rpm",
+   "Par máximo CE",
+   "112 Nm @ 4250 rpm",
+   "Transmisión final",
+   "Cadena",
+   "Embrague",
+   "Multidisco, bañado en aceite y asistido (anti-rebote)",
+   "Caja de cambios",
+   "6 velocidades",
+   "Rueda delantera",
+   "Aleación de aluminio. 17 x 3,5 pulgadas. 120/70 ZR17",
+   "Rueda trasera",
+   "Aleación de aluminio. 17 x 5,0 pulgadas. 160/60 ZR17",
+   "Suspensión delantera",
+   "Horquilla Marzocchi de 43 mm, con 120 mm de recorrido",
+   "Suspensión trasera",
+   "Doble amortiguador con ajuste de precarga. 120 mm de recorrido",
+   "Freno delantero",
+   "Doble disco de 320 mm con pinzas radiales Brembo M50 de 4 pistones y ABS",
+   "Freno trasero",
+   "Disco de 220 mm con pinza flotante Nissin de 2 pistones y ABS",
+   "Instrumentos",
+   "Doble esfera con velocímetro y tacómetro analógicos y pantallas LCD multifunción",
+   "Altura del asiento",
+   "809 mm",
+   "Altura total sin espejos",
+   "1097 mm",
+   "Peso en orden de marcha",
+   "216 kg",
+   "Capacidad del depósito",
+   "14,5 L",
+   "Consumo de combustible",
+   "5,1 litros / 100 km",
+   "Mantenimiento",
+   "Cada 16.000 km o 12 meses, lo que ocurra antes"
+  ],
+  "pdf": "/docs/fichas/ficha-Speed-Twin-1200.pdf",
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Speed Twin 1200"
+   },
+   {
+    "t": "h",
+    "v": "Leyenda con actitud"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "LA SPEED TWIN 1200 EN CIFRAS"
+   },
+   {
+    "t": "stat",
+    "n": "1200",
+    "pre": "",
+    "suf": "",
+    "label": "CC MOTOR"
+   },
+   {
+    "t": "stat",
+    "n": "112",
+    "pre": "",
+    "suf": "",
+    "label": "NM PAR MÁXIMO"
+   },
+   {
+    "t": "stat",
+    "n": "216",
+    "pre": "",
+    "suf": "",
+    "label": "KG EN ORDEN DE MARCHA"
+   },
+   {
+    "t": "stat",
+    "n": "16000",
+    "pre": "",
+    "suf": "",
+    "label": "KMS INTERVALO DE MANTENIMIENTO"
+   },
+   {
+    "t": "h",
+    "v": "CLÁSICA Y DEPORTIVA"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Speed Twin 1200 une el estilo clásico de Triumph con una parte ciclo deportiva."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "SPEED TWIN 1200"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Motor bicilíndrico de 1200 cc con 112 Nm de par, horquilla Marzocchi de 43 mm y frenos delanteros Brembo M50 de doble disco."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "scrambler-900",
+  "cat": "Classics",
+  "name": "Scrambler 900",
+  "images": [
+   "/img/scrambler-900-0.png",
+   "/img/scrambler-900-1.png",
+   "/img/sc9-hero.jpg"
+  ],
+  "intro": [
+   "La Scrambler 900 tiene el auténtico estilo scrambler, preparada para la ciudad y para salir del asfalto.",
+   "Motor bicilíndrico de 900 cc con 80 Nm de par a 3250 rpm y escape 2:2 de salida lateral alta."
+  ],
+  "specs": [
+   "Motor",
+   "Bicilíndrico en paralelo calado a 270º, 8 válvulas, SOHC. Refrigeración líquida.",
+   "Cilindrada",
+   "900 cc",
+   "Diámetro",
+   "84.6 mm",
+   "Carrera",
+   "80 mm",
+   "Relación de compresión",
+   "11:1",
+   "Potencia máxima CE",
+   "65 CV (47.8 kW) @ 7250 rpm",
+   "Par máximo CE",
+   "80 Nm @ 3250 rpm",
+   "Alimentación",
+   "Inyección electrónica secuencial multi-punto",
+   "Escape",
+   "Sistema de escape 2:2 con silenciadores de acero inoxidable cepillado con salida lateral alta",
+   "Transmisión final",
+   "Cadena",
+   "Embrague",
+   "Multidisco, bañado en aceite y asistido (anti-rebote)",
+   "Caja de cambios",
+   "5 velocidades",
+   "Mantenimiento",
+   "Cada 16.000 km o 12 meses, lo que ocurra primero",
+   "Garantía",
+   "2 años"
+  ],
+  "pdf": "/docs/fichas/ficha-scrambler-900.pdf",
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Scrambler 900"
+   },
+   {
+    "t": "h",
+    "v": "Dentro y fuera del asfalto"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "LA SCRAMBLER 900 EN CIFRAS"
+   },
+   {
+    "t": "stat",
+    "n": "900",
+    "pre": "",
+    "suf": "",
+    "label": "CC MOTOR"
+   },
+   {
+    "t": "stat",
+    "n": "80",
+    "pre": "",
+    "suf": "",
+    "label": "NM PAR MÁXIMO"
+   },
+   {
+    "t": "stat",
+    "n": "65",
+    "pre": "",
+    "suf": "",
+    "label": "CV POTENCIA MÁXIMA"
+   },
+   {
+    "t": "stat",
+    "n": "16000",
+    "pre": "",
+    "suf": "",
+    "label": "KMS INTERVALO DE MANTENIMIENTO"
+   },
+   {
+    "t": "h",
+    "v": "ESPÍRITU SCRAMBLER"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Scrambler 900 tiene el auténtico estilo scrambler, preparada para la ciudad y para salir del asfalto."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "SCRAMBLER 900"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Motor bicilíndrico de 900 cc con 80 Nm de par a 3250 rpm y escape 2:2 de salida lateral alta."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tiger-sport-660-g2",
+  "cat": "Adventure",
+  "name": "Tiger Sport 660 G2",
+  "images": [
+   "/img/ts6g2-hero.jpg",
+   "/img/ts6g2-roja.jpg"
+  ],
+  "intro": [
+   "La Tiger Sport 660 combina agilidad deportiva con comodidad para el uso diario y los viajes.",
+   "Una moto para moverse por la ciudad durante la semana y salir a la ruta cuando quieras."
+  ],
+  "specs": [],
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Tiger Sport 660 G2"
+   },
+   {
+    "t": "h",
+    "v": "Deportiva y viajera"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "En cifras"
+   },
+   {
+    "t": "h",
+    "v": "LISTA PARA SALIR"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Tiger Sport 660 combina agilidad deportiva con comodidad para el uso diario y los viajes."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "TIGER SPORT 660 G2"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Una moto para moverse por la ciudad durante la semana y salir a la ruta cuando quieras."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tiger-900-gt-aragon-edition",
+  "cat": "Adventure",
+  "name": "Tiger 900 GT Aragón Edition",
+  "images": [
+   "/img/tiger-900-gt-aragon-0.png",
+   "/img/t9gta-hero.jpg"
+  ],
+  "intro": [
+   "La Tiger 900 GT Aragón Edition es una edición especial de la familia Tiger 900, con gráficos y colores propios.",
+   "Pensada para viajar por ruta con el estilo de las Tiger y una presencia que se distingue."
+  ],
+  "specs": [],
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Tiger 900 GT Aragón Edition"
+   },
+   {
+    "t": "h",
+    "v": "Edición especial"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "En cifras"
+   },
+   {
+    "t": "h",
+    "v": "CARÁCTER PROPIO"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Tiger 900 GT Aragón Edition es una edición especial de la familia Tiger 900, con gráficos y colores propios."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "TIGER 900 GT ARAGÓN EDITION"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Pensada para viajar por ruta con el estilo de las Tiger y una presencia que se distingue."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tiger-900-rally-aragon-edition",
+  "cat": "Adventure",
+  "name": "Tiger 900 Rally Aragón Edition",
+  "images": [
+   "/img/t9ra-hero.jpg",
+   "/img/t9ra-roja.jpg"
+  ],
+  "intro": [
+   "La Tiger 900 Rally Aragón Edition es la versión aventurera de la edición especial Aragón.",
+   "Preparada para seguir viaje cuando se termina el asfalto."
+  ],
+  "specs": [],
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Tiger 900 Rally Aragón Edition"
+   },
+   {
+    "t": "h",
+    "v": "Edición especial"
+   },
+   {
+    "t": "b",
+    "v": "Test Ride"
+   },
+   {
+    "t": "b",
+    "v": "Pedir presupuesto"
+   },
+   {
+    "t": "h",
+    "v": "En cifras"
+   },
+   {
+    "t": "h",
+    "v": "ESPÍRITU AVENTURERO"
+   },
+   {
+    "t": "p",
+    "v": [
+     "La Tiger 900 Rally Aragón Edition es la versión aventurera de la edición especial Aragón."
+    ]
+   },
+   {
+    "t": "h",
+    "v": "TIGER 900 RALLY ARAGÓN EDITION"
+   },
+   {
+    "t": "p",
+    "v": [
+     "Preparada para seguir viaje cuando se termina el asfalto."
     ]
    }
   ]

@@ -1,5 +1,5 @@
 import { dealer } from './data/dealer'
-export const wa = (msg = '') => `https://wa.me/${dealer.whatsapp}${msg ? `?text=${encodeURIComponent(msg)}` : ''}`
+export const wa = (msg = '', numero = dealer.whatsapp) => `https://wa.me/${numero}${msg ? `?text=${encodeURIComponent(msg)}` : ''}`
 const hoy = () => new Date().toISOString().slice(0, 10)
 export const vigente = (desde, hasta) => (!desde || hoy() >= desde) && (!hasta || hoy() <= hasta)
 // URL de una moto, igual a la del sitio original: /classics/bonneville-t100
