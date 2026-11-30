@@ -20,5 +20,7 @@ export const dealer = {
   telefono: '+54 9 11 2167-8119',
   instagram: 'https://www.instagram.com/triumph.madero/',
   youtube: 'https://www.youtube.com/@OfficialTriumph',
-  formEndpoint: '', // URL de Formspree (https://formspree.io/f/xxxx). Si esta vacio, los formularios abren WhatsApp (consultas a ventas, turnos al taller).
+  // Clave de Web3Forms (es publica, va en el front). Los formularios llegan por mail a la casilla con la que se creo.
+  // Si esta vacia o el envio falla, los formularios abren WhatsApp (consultas a ventas, turnos al taller).
+  web3formsKey: '1fc2387d-b83d-43c5-a0d5-62cb283e6e5a',
 }
