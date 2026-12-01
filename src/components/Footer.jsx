@@ -13,7 +13,7 @@ export default function Footer() {
     <>
       {/* Boton flotante de WhatsApp en todas las paginas (pedido de la agencia 2026-11-17) */}
       {mostrarContacto && (
-        <a className="wapp" href={wa('Hola! Quiero hacer una consulta')} target="_blank" rel="noreferrer" aria-label="WhatsApp">
+        <a className="wapp" href={wa('Hola! Quiero hacer una consulta', dealer.tallerWhatsapp)} target="_blank" rel="noreferrer" aria-label="WhatsApp">
           <IcoWa /><span className="wapp-t">WhatsApp</span>
         </a>
       )}

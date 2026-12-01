@@ -208,6 +208,13 @@ h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin
 .pop img{width:100%}
 .pop-b{padding:28px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .pop-x{position:absolute;top:8px;right:10px;z-index:2;width:36px;height:36px;border:0;border-radius:50%;background:#000;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.pop-bg.pop-suave{background:rgba(0,0,0,.45);backdrop-filter:blur(4px);animation:fade .6s}
+.pop.pop-img{width:auto;max-width:none;max-height:none;overflow:hidden;background:#111;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.5);display:flex;flex-direction:column;animation:suave .6s cubic-bezier(.2,.8,.2,1)}
+.pop.pop-img img{display:block;width:auto;height:auto;max-width:min(430px,calc(100vw - 48px));max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);margin:0 auto}
+.pop-img .pop-x{background:#fff;color:#000;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.pop-cta{display:block;margin:12px;padding:13px;border-radius:999px;background:#25d366;color:#fff;font-weight:700;text-align:center;text-decoration:none}
+.pop-cta:hover{filter:brightness(1.08)}
+@keyframes suave{from{transform:translateY(16px) scale(.94);opacity:0}}
 @keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(24px);opacity:0}}
 
 
