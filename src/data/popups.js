@@ -7,7 +7,7 @@ export const popups = [
     id: 'gama-400-anticipo-50',
     activo: true,
     desde: '2026-11-30',
-    hasta: '', // sin fecha de fin: poner activo:false cuando termine la promo
+    hasta: '2026-12-31', // ultimo dia que se muestra; desde el 1 de enero no aparece mas
     titulo: 'Gama 400cc: anticipo del 50% + 12 cuotas a tasa 0% + UVA, desde $445.000. Lola Mora 420, Puerto Madero',
     imagen: '/img/popup-400cc.jpg',
     soloImagen: true,
